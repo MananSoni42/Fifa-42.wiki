@@ -23,18 +23,6 @@ We decided to rewrite the entire game in Python with an aim of making the origin
     - [ ] Come up with an improved (hard-coded) AI team
     - [ ] Train a realistic AI team using Reinforcement Learning - release v3.0
 
-## Wiki
-This wiki contains (almost) everything you will need to know to about Fifa-42.  
-
-* Basics
-    * An overview of the codebase
-* Game mechanics
-    * How it works
-    * Understanding the AI agent
-* Contributing
-    * Setting up locally
-    * Compiling as an exexutable
-
 ## Contributing
 If you want to contribute to this project, please open an issue and I would be happy to help you!
 
