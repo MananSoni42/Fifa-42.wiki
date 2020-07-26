@@ -5,7 +5,7 @@ class Game()
 Class that controls the entire game
 
 <a name="game.Game.__init__"></a>
-#### \_\_init\_\_
+## \_\_init\_\_
 
 ```python
  | __init__(team1, team2)
@@ -19,7 +19,7 @@ Initializes the game
 - `team2` _Team_ - Left-facing team
 
 <a name="game.Game.check_interruptions"></a>
-#### check\_interruptions
+## check\_interruptions
 
 ```python
  | check_interruptions()
@@ -30,7 +30,7 @@ Check for special keyboard buttons
 Sets internal flags to pause, quit the game or run it in debug mode
 
 <a name="game.Game.same_team_collision"></a>
-#### same\_team\_collision
+## same\_team\_collision
 
 ```python
  | same_team_collision(team, free)
@@ -39,7 +39,7 @@ Sets internal flags to pause, quit the game or run it in debug mode
 Check if current player collides with any other players of the same team
 
 <a name="game.Game.diff_team_collision"></a>
-#### diff\_team\_collision
+## diff\_team\_collision
 
 ```python
  | diff_team_collision(team1, team2, free)
@@ -48,7 +48,7 @@ Check if current player collides with any other players of the same team
 Check if current player collides with any other players of the opposite team
 
 <a name="game.Game.collision"></a>
-#### collision
+## collision
 
 ```python
  | collision(team1, team2, ball)
@@ -57,7 +57,7 @@ Check if current player collides with any other players of the opposite team
 Handle collisions between all in-game players.
 
 <a name="game.Game.text_draw"></a>
-#### text\_draw
+## text\_draw
 
 ```python
  | text_draw(win, text, rect, align='center')
@@ -73,7 +73,7 @@ Utility to draw text
 - `align` _string_ - text alignment can be one of 'left', 'right', 'center' (defaults to 'center')
 
 <a name="game.Game.goal_draw"></a>
-#### goal\_draw
+# goal\_draw
 
 ```python
  | goal_draw(win)
@@ -82,7 +82,7 @@ Utility to draw text
 Display the current score (goals for each side)
 
 <a name="game.Game.field_draw"></a>
-#### field\_draw
+## field\_draw
 
 ```python
  | field_draw(win, hints)
@@ -96,7 +96,7 @@ Draw the football pitch
 - `hints` _bool_ - If (movement-based) hints are to be shown
 
 <a name="game.Game.draw"></a>
-#### draw
+## draw
 
 ```python
  | draw(win, hints=True)
@@ -118,7 +118,7 @@ Draw the pause
 Displays statistics for possession, pass accuracy and shot accuracy
 
 <a name="game.Game.get_state"></a>
-#### get\_state
+## get\_state
 
 ```python
  | get_state()
@@ -141,7 +141,7 @@ state = {
 ```
 
 <a name="game.Game.next"></a>
-#### next
+## next
 
 ```python
  | next()
@@ -152,7 +152,7 @@ Move the game forward by 1 frame
 Passes state objects to the teams and pass their actions to ```move_next()```
 
 <a name="game.Game.move_next"></a>
-#### move\_next
+## move\_next
 
 ```python
  | move_next(a1, a2)
