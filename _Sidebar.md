@@ -1,4 +1,4 @@
-# Table of contents
+# Overview
 * [Home](https://github.com/MananSoni42/Fifa-42/wiki/Home)
 * APIs
     * [Game](https://github.com/MananSoni42/Fifa-42/wiki/Game)
