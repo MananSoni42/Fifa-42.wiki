@@ -10,7 +10,7 @@ Implement the move method to instantiate a valid agent
 ## \_\_init\_\_
 
 ```python
- | __init__(id, team_id, pos)
+ | __init__(id, team_id, pos, dir='L')
 ```
 
 Initialize a player
@@ -20,6 +20,7 @@ Initialize a player
 - `id` _int_ - Player's unique ID
 - `team_id` _int_ - ID of the team the player plays for
 - `pos` _Point_ - The player's initial position
+- `dir` _string_ - The player's current direction (which way it faces). Either 'R' or 'L'
 
 <a name="agent.Agent.draw"></a>
 ## draw
