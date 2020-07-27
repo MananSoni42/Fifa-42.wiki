@@ -13,7 +13,7 @@
     * [Agent.RandomAgent](https://github.com/MananSoni42/Fifa-42/wiki/Agent.RandomAgent)
     * [Agent.OriginalAIAgent](https://github.com/MananSoni42/Fifa-42/wiki/Agent.OriginalAIAgent)
 * [Team](https://github.com/MananSoni42/Fifa-42/wiki/Team)
-    * [Team.NoTeam](https://github.com/MananSoni42/Fifa-42/wiki/Team.HumanTeam)
+    * [Team.NoTeam](https://github.com/MananSoni42/Fifa-42/wiki/Team.NoTeam)
     * [Team.HumanTeam](https://github.com/MananSoni42/Fifa-42/wiki/Team.HumanTeam)
     * [Team.RandomTeam](https://github.com/MananSoni42/Fifa-42/wiki/Team.RandomTeam)
     * [Team.OriginalAITeam](https://github.com/MananSoni42/Fifa-42/wiki/Team.OriginalAITeam)
